@@ -1,0 +1,190 @@
+{
+ "schema": 1,
+ "file": "KL-ideas-Crrow.md",
+ "project": "kl_crrow",
+ "generated": "2026-11-27",
+ "register_version": "b63d365",
+ "doc_sha256": "08ba56a6b97397f5bbca09c0a65d454a4802d0f695599977ee5289f8a1d7f7c5",
+ "links": [
+  {
+   "record": "act.emergency-banking-relief-act",
+   "category": "acts_of_congress",
+   "url": "https://www.govinfo.gov/content/pkg/STATUTE-48/pdf/STATUTE-48-Pg1.pdf",
+   "record_hash": "80477fe03c9c",
+   "count": 1,
+   "texts": [
+    "Emergency Banking Relief Act"
+   ]
+  },
+  {
+   "record": "act.organic-act-of-1871",
+   "category": "acts_of_congress",
+   "url": "https://www.govinfo.gov/content/pkg/STATUTE-16/pdf/STATUTE-16-Pg419.pdf",
+   "record_hash": "4482a22ed2ed",
+   "count": 1,
+   "texts": [
+    "the Organic Act of 1871"
+   ]
+  },
+  {
+   "record": "case.roe-v-wade-1973",
+   "category": "cases",
+   "url": "https://supreme.justia.com/cases/federal/us/410/113/",
+   "record_hash": "cb5571722333",
+   "count": 1,
+   "texts": [
+    "Roe v. Wade"
+   ]
+  },
+  {
+   "record": "case.united-states-v-bevans-1818",
+   "category": "cases",
+   "url": "https://supreme.justia.com/cases/federal/us/16/336/",
+   "record_hash": "7fc22b760837",
+   "count": 1,
+   "texts": [
+    "US v. Bevans"
+   ]
+  },
+  {
+   "record": "const.amend.14",
+   "category": "constitution",
+   "url": "https://constitution.congress.gov/constitution/amendment-14/",
+   "record_hash": "2a0e242eb641",
+   "count": 2,
+   "texts": [
+    "14th Amendment"
+   ]
+  },
+  {
+   "record": "const.amend.16",
+   "category": "constitution",
+   "url": "https://constitution.congress.gov/constitution/amendment-16/",
+   "record_hash": "0b2adedeafa5",
+   "count": 1,
+   "texts": [
+    "16th Amendment"
+   ]
+  },
+  {
+   "record": "const.art.1",
+   "category": "constitution",
+   "url": "https://constitution.congress.gov/constitution/article-1/",
+   "record_hash": "026b80afe346",
+   "count": 2,
+   "texts": [
+    "Article I"
+   ]
+  },
+  {
+   "record": "const.art.1.s10",
+   "category": "constitution_clauses",
+   "url": "https://constitution.congress.gov/browse/article-1/section-10/",
+   "record_hash": "8d5672a71a36",
+   "count": 1,
+   "texts": [
+    "Art. I, §10, cl. 1"
+   ]
+  },
+  {
+   "record": "const.art.1.s9.c4",
+   "category": "constitution_clauses",
+   "url": "https://constitution.congress.gov/browse/article-1/section-9/",
+   "record_hash": "1b9e8f307411",
+   "count": 1,
+   "texts": [
+    "Art. I §9 cl. 2"
+   ]
+  },
+  {
+   "record": "const.art.2",
+   "category": "constitution",
+   "url": "https://constitution.congress.gov/constitution/article-2/",
+   "record_hash": "4609f90a86ab",
+   "count": 2,
+   "texts": [
+    "Article II"
+   ]
+  },
+  {
+   "record": "const.art.3",
+   "category": "constitution",
+   "url": "https://constitution.congress.gov/constitution/article-3/",
+   "record_hash": "bc481f60db04",
+   "count": 2,
+   "texts": [
+    "Article III"
+   ]
+  },
+  {
+   "record": "const.bill-of-rights",
+   "category": "constitution",
+   "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
+   "record_hash": "0ec9a81f7f42",
+   "count": 1,
+   "texts": [
+    "the Bill of Rights"
+   ]
+  },
+  {
+   "record": "const.declaration-of-independence",
+   "category": "constitution",
+   "url": "https://www.archives.gov/founding-docs/declaration-transcript",
+   "record_hash": "54f2cc705b48",
+   "count": 1,
+   "texts": [
+    "the Declaration of Independence"
+   ]
+  },
+  {
+   "record": "form.w-4",
+   "category": "irs_forms",
+   "url": "https://www.irs.gov/forms-pubs/about-form-w-4",
+   "record_hash": "d173ce281d52",
+   "count": 1,
+   "texts": [
+    "W-4"
+   ]
+  },
+  {
+   "record": "form.w-8ben",
+   "category": "irs_forms",
+   "url": "https://www.irs.gov/forms-pubs/about-form-w-8-ben",
+   "record_hash": "16a1c3576aa4",
+   "count": 1,
+   "texts": [
+    "W-8BEN"
+   ]
+  },
+  {
+   "record": "usc.18.242",
+   "category": "usc_sections",
+   "url": "https://www.law.cornell.edu/uscode/text/18/242",
+   "record_hash": "725262b8d6aa",
+   "count": 1,
+   "texts": [
+    "18 U.S.C. §242"
+   ]
+  },
+  {
+   "record": "usc.35.101",
+   "category": "usc_sections",
+   "url": "https://www.law.cornell.edu/uscode/text/35/101",
+   "record_hash": "72c6f134ac25",
+   "count": 1,
+   "texts": [
+    "35 U.S.C. §101"
+   ]
+  },
+  {
+   "record": "usc.42.1983",
+   "category": "usc_sections",
+   "url": "https://www.law.cornell.edu/uscode/text/42/1983",
+   "record_hash": "94512b71343c",
+   "count": 1,
+   "texts": [
+    "42 U.S.C. §1983"
+   ]
+  }
+ ]
+}
