@@ -1,8 +1,17 @@
 {
+  "repeat_scope": "bullet",
   "suppress": [
-    {"text": "Dobbs", "url_contains": "19-1392", "reason": "User 2026-11-23: the Dobbs KL means is an older case (tax or political status); the transcript never says Dobbs, the summary glossed it. Held until the case is identified."},
-    {"text": "Black's Law Dictionary", "url_contains": "thelawdictionary.org", "reason": "User 2026-11-23: thelawdictionary.org is a weak link; waiting for a better edition link (see pending/kl_champion_2026-11-23.json)."}
+    {
+      "text": "Dobbs",
+      "url_contains": "19-1392",
+      "reason": "User 2026-11-23: the Dobbs KL means is an older case (tax or political status); the transcript never says Dobbs, the summary glossed it. Held until the case is identified."
+    },
+    {
+      "text": "Black's Law Dictionary",
+      "url_contains": "thelawdictionary.org",
+      "reason": "User 2026-11-23: thelawdictionary.org is a weak link; waiting for a better edition link (see pending/kl_champion_2026-11-23.json)."
+    }
   ],
   "force": [],
-  "notes": "Holds set 2026-11-23."
+  "notes": "Holds set 2026-11-23. 2026-11-28: repeat_scope 'bullet' (user: link a citation once per bullet on every hand-built page; consistency and readability)."
 }
