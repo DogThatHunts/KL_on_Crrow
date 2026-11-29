@@ -1,0 +1,6 @@
+{
+ "_about": "Citations sidecar: cite links it and refills its register columns from the register (citelink/sidecar.py).",
+ "sidecar": true,
+ "suppress": [],
+ "force": []
+}
