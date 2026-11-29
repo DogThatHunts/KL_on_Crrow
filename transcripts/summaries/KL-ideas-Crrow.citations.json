@@ -3,8 +3,8 @@
  "file": "KL-ideas-Crrow.md",
  "project": "kl_crrow",
  "generated": "2026-11-28",
- "register_version": "2aced95",
- "doc_sha256": "40ee5b22d928009917c9f29a716d70a66eb168d871b6c6d2bdf48a39f3039748",
+ "register_version": "99131b8",
+ "doc_sha256": "af3abbd05fa5db5e9633a45045d533a63a3e6a306eaf1fcfe0ecd7e5aca154ad",
  "links": [
   {
    "record": "act.emergency-banking-relief-act",
@@ -65,6 +65,16 @@
    "count": 1,
    "texts": [
     "US v. Bevans"
+   ]
+  },
+  {
+   "record": "case.united-states-v-slater-1982",
+   "category": "cases",
+   "url": "https://www.courtlistener.com/opinion/1431982/united-states-v-slater/",
+   "record_hash": "a9fefe8844ca",
+   "count": 1,
+   "texts": [
+    "US v. Slater"
    ]
   },
   {
@@ -198,6 +208,16 @@
    ]
   },
   {
+   "record": "sec.corpus-juris-secundum",
+   "category": "secondary_authorities",
+   "url": "https://store.legal.thomsonreuters.com/en-us/products/corpus-juris-secundum-22023000",
+   "record_hash": "6f124a35789a",
+   "count": 1,
+   "texts": [
+    "Corpus Juris Secundum"
+   ]
+  },
+  {
    "record": "sec.lieber-code",
    "category": "secondary_authorities",
    "url": "https://avalon.law.yale.edu/19th_century/lieber.asp",
@@ -206,6 +226,27 @@
    "texts": [
     "Lieber Code",
     "the Lieber Code"
+   ]
+  },
+  {
+   "record": "sec.ucc-1-financing-statement",
+   "category": "secondary_authorities",
+   "url": "https://www.law.cornell.edu/ucc/9/9-502",
+   "record_hash": "2735df4a417b",
+   "count": 6,
+   "texts": [
+    "UCC-1 financing statement",
+    "UCC-1"
+   ]
+  },
+  {
+   "record": "treaty.treaty-of-paris-1783",
+   "category": "treaties",
+   "url": "https://www.archives.gov/milestone-documents/treaty-of-paris",
+   "record_hash": "9acbc9fe8917",
+   "count": 3,
+   "texts": [
+    "1783 Treaty of Paris"
    ]
   },
   {
