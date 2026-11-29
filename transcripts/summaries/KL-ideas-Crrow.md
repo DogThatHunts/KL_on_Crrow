@@ -211,7 +211,7 @@ KL builds an extended chronological chain of U.S. Supreme Court cases across epi
 ## 8. UCC-1 financing statements and commercial liens
 
 - **Claim:** A [UCC-1 financing statement](https://www.law.cornell.edu/ucc/9/9-502) filed with a Secretary of State (in any one state — effective nationwide) can be used to claim legal and equitable title to one's own body/DNA and biological materials as "collateral," pre-empting later claims (e.g., a vaccine manufacturer's or government's) to alter or use that DNA without consent.
-  **Support:** Reads specific UCC-1 collateral language ("all property held in trust, but limited to any DNA, cell, DNA, cell line, retina scans, fingerprints...") filed by KL years before the interview.
+  **Support:** Reads specific [UCC-1](https://www.law.cornell.edu/ucc/9/9-502) collateral language ("all property held in trust, but limited to any DNA, cell, DNA, cell line, retina scans, fingerprints...") filed by KL years before the interview.
   **Source:** [285](../MD/285-TranscriptFull.md) — "I made a claim on my own DNA that it's my property... you can't touch my body" (line 95, 99).
 
 - **Claim:** A [UCC-1](https://www.law.cornell.edu/ucc/9/9-502) (a commercial lien) is legally "a notice of a claim" that attaches to a person's all-caps entity name, reaching everything owned "commercially" under that name — including shared assets/credit of family members — making it an aggressive, adversarial act; only the original filer can remove it, via a UCC-3 termination form.

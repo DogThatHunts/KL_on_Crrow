@@ -3,8 +3,8 @@
  "file": "KL-ideas-Crrow.md",
  "project": "kl_crrow",
  "generated": "2026-11-28",
- "register_version": "99131b8",
- "doc_sha256": "af3abbd05fa5db5e9633a45045d533a63a3e6a306eaf1fcfe0ecd7e5aca154ad",
+ "register_version": "75d8d43",
+ "doc_sha256": "662a63878687b711477fe3e340a31104b92d62c9297f55746aa98c57ad68f978",
  "links": [
   {
    "record": "act.emergency-banking-relief-act",
@@ -221,7 +221,7 @@
    "record": "sec.lieber-code",
    "category": "secondary_authorities",
    "url": "https://avalon.law.yale.edu/19th_century/lieber.asp",
-   "record_hash": "abdb58cbdff5",
+   "record_hash": "8ce83e00d41f",
    "count": 2,
    "texts": [
     "Lieber Code",
@@ -233,7 +233,7 @@
    "category": "secondary_authorities",
    "url": "https://www.law.cornell.edu/ucc/9/9-502",
    "record_hash": "2735df4a417b",
-   "count": 6,
+   "count": 7,
    "texts": [
     "UCC-1 financing statement",
     "UCC-1"
