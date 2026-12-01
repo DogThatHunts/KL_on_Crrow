@@ -2,9 +2,9 @@
  "schema": 1,
  "file": "citations-sidecar.md",
  "project": "kl_crrow",
- "generated": "2026-11-28",
- "register_version": "75d8d43",
- "doc_sha256": "ca0cd779ad0a2add62ff7c7738c7c9198bd32f1c282a0fa559910ebd7a57557c",
+ "generated": "2026-11-30",
+ "register_version": "28fbcad",
+ "doc_sha256": "01d836715ce712065fc1e929ecd60d4d59b5d0418a7cdf88c75cde2d64812ab4",
  "links": [
   {
    "record": "act.buck-act",
@@ -36,6 +36,17 @@
    "texts": [
     "Federal Reserve Act",
     "federalreserve.gov"
+   ]
+  },
+  {
+   "record": "act.house-joint-resolution-192",
+   "category": "acts_of_congress",
+   "url": "https://www.govinfo.gov/content/pkg/STATUTE-48/pdf/STATUTE-48-Pg112-3.pdf",
+   "record_hash": "2b6f85487e71",
+   "count": 2,
+   "texts": [
+    "House Joint Resolution 192",
+    "govinfo.gov"
    ]
   },
   {
